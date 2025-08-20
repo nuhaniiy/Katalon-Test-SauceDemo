@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>SITTC10-chekout tanpa produk</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>294712d2-8ed6-411d-956f-10ee2058a65d</testCaseGuid>
+</TestCaseEntity>

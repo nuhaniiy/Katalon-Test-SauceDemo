@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>SITTC09-Checkout dengan data valid</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5cce661b-50c5-4dbe-a86d-bd84b0710f3c</testCaseGuid>
+</TestCaseEntity>

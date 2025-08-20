@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>SITTC12-Cancel checkout</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ffaacd52-d652-4f97-8288-619e0650ad5c</testCaseGuid>
+</TestCaseEntity>

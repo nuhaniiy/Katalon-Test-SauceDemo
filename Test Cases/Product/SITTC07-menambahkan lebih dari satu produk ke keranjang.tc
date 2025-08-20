@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>SITTC07-menambahkan lebih dari satu produk ke keranjang</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>918b17ab-40d8-420f-8bff-91ed85767795</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>SITTC003-Login dengan akun yang dikunci</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>585b73c8-dd14-4232-971e-e17d48efc8c8</testCaseGuid>
+</TestCaseEntity>
